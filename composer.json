@@ -1,0 +1,30 @@
+{
+    "name": "kaio-souza/calculadora-cbs-ibs-php",
+    "description": "Calculadora da Reforma Tributária (CBS, IBS e Imposto Seletivo) em PHP puro: regime regular, Simples Nacional, bases de cálculo, NFS-e, pedágio, XML dos DF-e e dados abertos, com as tabelas oficiais da Receita Federal embarcadas. Compatível com PHP >= 7.1.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["reforma tributaria", "cbs", "ibs", "imposto seletivo", "simples nacional", "nfe", "nfse", "lc 214-2025", "calculadora rtc"],
+    "authors": [
+        {
+            "name": "Kaio Souza",
+            "email": "profkaio@outlook.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.1"
+    },
+    "suggest": {
+        "ext-dom": "Necessária apenas para validar XML contra os XSDs oficiais (XmlService::validar)."
+    },
+    "autoload": {
+        "psr-4": {
+            "CalculadoraCbsIbs\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

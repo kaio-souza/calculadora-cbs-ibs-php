@@ -1,0 +1,51 @@
+name: Testes
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testes:
+    name: PHP ${{ matrix.php }}${{ matrix.sem-dom && ' (sem ext-dom)' || '' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.1', '7.2', '7.3', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5']
+        sem-dom: [false]
+        include:
+          # Garante que o cálculo e a geração de XML funcionam sem extensões opcionais.
+          - php: '8.5'
+            sem-dom: true
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: ${{ matrix.sem-dom && ':dom, :xml, :simplexml, :xmlwriter, :xmlreader, :bcmath, :gmp' || 'dom' }}
+          coverage: none
+          ini-values: error_reporting=-1, display_errors=On, zend.assertions=1
+          tools: composer:v2
+
+      - name: Validar composer.json
+        run: composer validate --strict
+
+      - name: Instalar (autoload)
+        run: composer install --no-interaction --no-progress --prefer-dist
+
+      - name: Lint (sintaxe na versão da matriz)
+        run: find src tests -name '*.php' -not -path 'src/Resources/dados/*' -print0 | xargs -0 -n1 php -l > /dev/null
+
+      - name: Testes contra os casos oficiais
+        run: php -d error_reporting=-1 tests/run.php
+
+      - name: Sem avisos ou depreciações
+        run: |
+          php -d error_reporting=-1 -d display_errors=1 tests/run.php > saida.txt 2>&1 || true
+          if grep -iE "deprecated|warning|notice" saida.txt; then
+            echo "::error::Avisos/depreciações encontrados"; exit 1
+          fi

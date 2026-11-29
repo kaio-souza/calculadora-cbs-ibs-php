@@ -1,0 +1,1004 @@
+[
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveCalcularCaminhoFelizCrt1ComImpostoSeletivoForaDaReceitaBruta",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "950.00",
+     "valorImpostoSeletivo": "50.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.oper.data",
+    "value",
+    "\"2027-03-15\""
+   ],
+   [
+    "$.oper.tpDoc",
+    "value",
+    "\"55\""
+   ],
+   [
+    "$.oper.CRT",
+    "value",
+    "\"1\""
+   ],
+   [
+    "$.oper.tpRegimeIBSCBS",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[0].nObj",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vRBSNitem",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSNDescricao",
+    "value",
+    "\"Receita bruta - interna\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vBC",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pIBSSN",
+    "value",
+    "\"1.25\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"11.88\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pCBSSN",
+    "value",
+    "\"2.75\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"26.12\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.IS.valor",
+    "value",
+    "\"50.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.totalItem",
+    "value",
+    "\"88.00\""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.total.vBC",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "value",
+    "\"11.88\""
+   ],
+   [
+    "$.total.vIBSSNtotPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.vCBSSNtot",
+    "value",
+    "\"26.12\""
+   ],
+   [
+    "$.total.vCBSSNtotPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.totalIs",
+    "value",
+    "\"50.00\""
+   ],
+   [
+    "$.total.totalTributos",
+    "value",
+    "\"88.00\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveManterImpostoSeletivoForaDaReceitaBrutaTambemAPartirDe2028",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2028-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "950.00",
+     "valorImpostoSeletivo": "50.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.oper.data",
+    "value",
+    "\"2028-03-15\""
+   ],
+   [
+    "$.objetos[0].nObj",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vRBSNitem",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSNDescricao",
+    "value",
+    "\"Receita bruta - interna\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vBC",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pIBSSN",
+    "value",
+    "\"1.25\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"11.88\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pCBSSN",
+    "value",
+    "\"2.75\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"26.12\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.IS.valor",
+    "value",
+    "\"50.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.totalItem",
+    "value",
+    "\"88.00\""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.total.vBC",
+    "value",
+    "\"950.00\""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "value",
+    "\"11.88\""
+   ],
+   [
+    "$.total.vIBSSNtotPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.vCBSSNtot",
+    "value",
+    "\"26.12\""
+   ],
+   [
+    "$.total.vCBSSNtotPendSusp",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.totalIs",
+    "value",
+    "\"50.00\""
+   ],
+   [
+    "$.total.totalTributos",
+    "value",
+    "\"88.00\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveIgnorarCampoDesconhecidoPRedutorEAplicarApenasODeslocamento",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2029-06-01",
+   "tpDoc": "55",
+   "CRT": "1",
+   "tpEnteGov": "2",
+   "pRedutor": "0.50",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.oper.tpEnteGov",
+    "value",
+    "\"2\""
+   ],
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pIBSSN",
+    "value",
+    "\"1.525\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"15.25\""
+   ],
+   [
+    "$.objetos[0].tribCalc.pCBSSN",
+    "value",
+    "\"2.475\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"24.75\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveRetornar422ParaTpEnteGovInvalido",
+  "payload": {
+   "id": "abc",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "tpEnteGov": "7",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.errors[0].code",
+    "value",
+    "\"VSN-024\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveRetornarNaoCalculadoParaCAtivSNSemLinhaNoCatalogo",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "99",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"NAO_CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vRBSNitem",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSNDescricao",
+    "value",
+    "\"Receita bruta - interna\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vBC",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[0].tribCalc.IS",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.total.vBC",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.total.totalTributos",
+    "doesNotExist",
+    ""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveResolverTpRBSNPelaLinhaDaCbsQuandoCodigoColideComImpostoSeletivo",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"12.50\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"27.50\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveCalcularCAtivSN90ComTpRBSN0",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "90",
+     "cClassTrib": "410001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vRBSNitem",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "0"
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSNDescricao",
+    "value",
+    "\"Não é receita bruta\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vBC",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"0.00\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveRetornarNaoImplementadoParaCClassTribComTratamentoSemImplementacao",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "620001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].nObj",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"NAO_IMPLEMENTADO\""
+   ],
+   [
+    "$.objetos[0].erros[0].code",
+    "value",
+    "\"VSN-027\""
+   ],
+   [
+    "$.objetos[0].tribCalc",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.total",
+    "doesNotExist",
+    ""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "tributacaoEmDocumentoEspecificoCalculaEmNfseSemVsn027",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "91",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "07",
+     "cClassTrib": "820001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[0].erros",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[0].tribCalc.vRBSNitem",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.tpRBSN",
+    "value",
+    "9"
+   ],
+   [
+    "$.objetos[0].tribCalc.vBC",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vIBSSN",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.objetos[0].tribCalc.vCBSSN",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.total.vBC",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.vCBSSNtot",
+    "value",
+    "\"0.00\""
+   ],
+   [
+    "$.total.totalTributos",
+    "value",
+    "\"0.00\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "naoImplementadoTambemEmNfse",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "91",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "07",
+     "cClassTrib": "800001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"NAO_IMPLEMENTADO\""
+   ],
+   [
+    "$.objetos[0].erros[0].code",
+    "value",
+    "\"VSN-027\""
+   ],
+   [
+    "$.total",
+    "doesNotExist",
+    ""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "cClassTribEncerradoEm2026NaoEhNaoImplementado_ehForaDeVigencia",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "220001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"INCONSISTENCIA_ENTRADA\""
+   ],
+   [
+    "$.objetos[0].erros[0].code",
+    "value",
+    "\"VSN-021\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveRetornar422ParaRegimeRegular",
+  "payload": {
+   "id": "abc",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "tpRegimeIBSCBS": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.errors[0].code",
+    "value",
+    "\"VSN-019\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveRetornar422QuandoListaDeItensVazia",
+  "payload": {
+   "id": "abc",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": []
+  },
+  "exps": [
+   [
+    "$.errors[0].code",
+    "value",
+    "\"VSN-011\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "deveAcumularErroDeValidacaoNoItemEIgnorarNaTotalizacao",
+  "payload": {
+   "id": "abc",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "-10.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    },
+    {
+     "numero": 2,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    },
+    {
+     "numero": 3,
+     "cAtivSN": "99",
+     "cClassTrib": "000001",
+     "baseCalculo": "500.00",
+     "valorImpostoSeletivo": "0.00"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].nObj",
+    "value",
+    "1"
+   ],
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"INCONSISTENCIA_ENTRADA\""
+   ],
+   [
+    "$.objetos[0].erros[0].code",
+    "value",
+    "\"VSN-002\""
+   ],
+   [
+    "$.objetos[0].tribCalc",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[1].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[2].estadoItem",
+    "value",
+    "\"NAO_CALCULADO\""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"1500.00\""
+   ],
+   [
+    "$.total.vBC",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "value",
+    "\"12.50\""
+   ],
+   [
+    "$.total.totalTributos",
+    "value",
+    "\"40.00\""
+   ]
+  ]
+ },
+ {
+  "arquivo": "SimplesNacionalControllerTest.java",
+  "nome": "naoImplementadoTemPrioridadeSobreValidacoesDoItemENaoAfetaOsDemais",
+  "payload": {
+   "id": "507f1f77bcf86cd799439011",
+   "versao": "2.0.0",
+   "data": "2027-03-15",
+   "tpDoc": "55",
+   "CRT": "1",
+   "itens": [
+    {
+     "numero": 1,
+     "cAtivSN": "01",
+     "cClassTrib": "620001",
+     "baseCalculo": "-10.00",
+     "valorImpostoSeletivo": "0.00"
+    },
+    {
+     "numero": 2,
+     "cAtivSN": "01",
+     "cClassTrib": "000001",
+     "baseCalculo": "1000.00",
+     "valorImpostoSeletivo": "0.00",
+     "pIBSSN": "1.25",
+     "pCBSSN": "2.75"
+    },
+    {
+     "numero": 3,
+     "cAtivSN": "99",
+     "cClassTrib": "800001",
+     "baseCalculo": "500.00",
+     "valorImpostoSeletivo": "0.00"
+    }
+   ]
+  },
+  "exps": [
+   [
+    "$.objetos[0].estadoItem",
+    "value",
+    "\"NAO_IMPLEMENTADO\""
+   ],
+   [
+    "$.objetos[0].erros[0].code",
+    "value",
+    "\"VSN-027\""
+   ],
+   [
+    "$.objetos[0].tribCalc",
+    "doesNotExist",
+    ""
+   ],
+   [
+    "$.objetos[1].estadoItem",
+    "value",
+    "\"CALCULADO\""
+   ],
+   [
+    "$.objetos[2].estadoItem",
+    "value",
+    "\"NAO_IMPLEMENTADO\""
+   ],
+   [
+    "$.objetos[2].erros[0].code",
+    "value",
+    "\"VSN-027\""
+   ],
+   [
+    "$.total.vRBSNtot",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.total.vBC",
+    "value",
+    "\"1000.00\""
+   ],
+   [
+    "$.total.vIBSSNtot",
+    "value",
+    "\"12.50\""
+   ],
+   [
+    "$.total.vCBSSNtot",
+    "value",
+    "\"27.50\""
+   ],
+   [
+    "$.total.totalTributos",
+    "value",
+    "\"40.00\""
+   ]
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+<?php
+
+// Gerado automaticamente por bin/gerar-dados.py - NÃO EDITAR.
+// Tabela GRUPO_DFE: 5 registro(s).
+
+return [
+    1 => ['GRDF_ID' => 1, 'GRDF_DESCRICAO' => 'MERCADORIAS', 'GRDF_INICIO_VIGENCIA' => '2026-01-01', 'GRDF_FIM_VIGENCIA' => null],
+    2 => ['GRDF_ID' => 2, 'GRDF_DESCRICAO' => 'SERVIÇOS', 'GRDF_INICIO_VIGENCIA' => '2026-01-01', 'GRDF_FIM_VIGENCIA' => null],
+    3 => ['GRDF_ID' => 3, 'GRDF_DESCRICAO' => 'TRANSPORTES', 'GRDF_INICIO_VIGENCIA' => '2026-01-01', 'GRDF_FIM_VIGENCIA' => null],
+    4 => ['GRDF_ID' => 4, 'GRDF_DESCRICAO' => 'FATURAS', 'GRDF_INICIO_VIGENCIA' => '2026-01-01', 'GRDF_FIM_VIGENCIA' => null],
+    5 => ['GRDF_ID' => 5, 'GRDF_DESCRICAO' => 'DOCUMENTOS ESPECIAIS E COMÉRCIO EXTERIOR', 'GRDF_INICIO_VIGENCIA' => '2026-01-01', 'GRDF_FIM_VIGENCIA' => null],
+];
